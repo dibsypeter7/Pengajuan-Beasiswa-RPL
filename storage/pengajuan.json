@@ -1,0 +1,35 @@
+[
+    {
+        "id": "PM-E0B4B783",
+        "nim": "244107060163",
+        "nama": "Rasya Pradipa Putra",
+        "email": "dipaputra28@gmail.com",
+        "program": "Beasiswa Prestasi",
+        "ipk": 4,
+        "alasan": "pintar",
+        "berkas": {
+            "ktm": {
+                "label": "KTM",
+                "nama_asli": "Screenshot (1306).png",
+                "nama_simpan": "ktm_f2869ac35f038278.png",
+                "ukuran_byte": 1171293,
+                "tipe": "image\/png"
+            },
+            "transkrip": {
+                "label": "Transkrip Nilai",
+                "nama_asli": "Screenshot (1306).png",
+                "nama_simpan": "transkrip_452b9b095aaa9e4f.png",
+                "ukuran_byte": 1171293,
+                "tipe": "image\/png"
+            },
+            "krs": {
+                "label": "KRS",
+                "nama_asli": "Screenshot (1306).png",
+                "nama_simpan": "krs_444cefcad02e1ae7.png",
+                "ukuran_byte": 1171293,
+                "tipe": "image\/png"
+            }
+        },
+        "tanggal": "2026-12-03 15:39:18"
+    }
+]
