@@ -1,0 +1,15 @@
+{
+  "name": "rasya/pengajuan-beasiswa",
+  "description": "Aplikasi pengajuan beasiswa mahasiswa - praktikum RPL",
+  "type": "project",
+  "require": {"php": ">=8.1", "ext-fileinfo": "*"},
+  "require-dev": {"phpunit/phpunit": "^10.5 || ^11.0"},
+  "autoload": {"psr-4": {"App\\": "src/"}},
+  "autoload-dev": {"psr-4": {"Tests\\": "src/test/"}},
+  "scripts": {
+    "lint": "find src public -name '*.php' -print0 | xargs -0 -n1 php -l",
+    "test": "phpunit",
+    "build": "php -r \"if (!is_dir('build')) mkdir('build', 0775, true); echo 'Build pemeriksaan struktur selesai.' . PHP_EOL;\"",
+    "ci": ["@lint", "@test", "@build"]
+  }
+}
